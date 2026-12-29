@@ -27,3 +27,4 @@ Software Engineering Student: Bemnet Kassa
 - Tracking changes using commits.
 - Working with branches.
 - Collaborating through pull requests.
+  I learned how to manage branches and resolve merge conflicts using Git.
