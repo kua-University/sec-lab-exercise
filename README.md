@@ -27,3 +27,5 @@ Software Engineering Student: Bemnet Kassa
 - Tracking changes using commits.
 - Working with branches.
 - Collaborating through pull requests.
+
+This project demonstrates my understanding of Git and GitHub collaboration.
