@@ -20,3 +20,10 @@ This repository contains practical exercises completed as part of the Introducti
 ## Author
 
 Software Engineering Student: Bemnet Kassa
+
+## What I Practiced
+
+- Creating and managing Git repositories.
+- Tracking changes using commits.
+- Working with branches.
+- Collaborating through pull requests.
