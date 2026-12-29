@@ -29,3 +29,5 @@ Software Engineering Student: Bemnet Kassa
 - Collaborating through pull requests.
 
 This project demonstrates my understanding of Git and GitHub collaboration.
+
+I learned how to manage branches and resolve merge conflicts using Git.
